@@ -108,8 +108,8 @@ export default function LeadsPage() {
     }
   };
 
-  // Get all leads for statistics (unfiltered)
-  const { leads: allLeads } = useFilteredLeads('all');
+  // Get all leads for statistics (unfiltered) - using the same hook instance
+  const allLeads = leads;
 
   // Don't render admin content for students
   if (user && user.role === 'student') {

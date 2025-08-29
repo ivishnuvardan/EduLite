@@ -44,33 +44,54 @@ function ActivityFeed() {
   const getStatusIcon = (status: string) => {
     switch (status) {
       case 'success':
-        return <CheckCircle className="h-4 w-4 text-green-500" />;
+        return <CheckCircle className="h-5 w-5 text-green-500" />;
       case 'warning':
-        return <AlertCircle className="h-4 w-4 text-yellow-500" />;
+        return <AlertCircle className="h-5 w-5 text-yellow-500" />;
       case 'info':
-        return <Clock className="h-4 w-4 text-blue-500" />;
+        return <Clock className="h-5 w-5 text-blue-500" />;
       default:
-        return <Activity className="h-4 w-4 text-gray-500" />;
+        return <Activity className="h-5 w-5 text-gray-500" />;
+    }
+  };
+
+  const getStatusColor = (status: string) => {
+    switch (status) {
+      case 'success':
+        return 'border-l-green-500 bg-green-50/50 dark:bg-green-950/20';
+      case 'warning':
+        return 'border-l-yellow-500 bg-yellow-50/50 dark:bg-yellow-950/20';
+      case 'info':
+        return 'border-l-blue-500 bg-blue-50/50 dark:bg-blue-950/20';
+      default:
+        return 'border-l-gray-500 bg-gray-50/50 dark:bg-gray-950/20';
     }
   };
 
   return (
-    <Card className="shadow-lg">
-      <CardHeader>
-        <CardTitle className="flex items-center gap-2">
-          <Activity className="h-5 w-5" />
+    <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-violet-50 to-violet-100 dark:from-violet-950/50 dark:to-violet-900/50">
+      <CardHeader className="pb-6">
+        <CardTitle className="flex items-center gap-3 text-violet-700 dark:text-violet-300">
+          <div className="p-2 bg-violet-500/10 rounded-full">
+            <Activity className="h-5 w-5 text-violet-600 dark:text-violet-400" />
+          </div>
           Recent Activity
         </CardTitle>
-        <CardDescription>Latest system activities and updates</CardDescription>
+        <CardDescription className="text-violet-600/70 dark:text-violet-400/70">Latest system activities and updates</CardDescription>
       </CardHeader>
       <CardContent>
         <div className="space-y-4">
           {activities.map((activity) => (
-            <div key={activity.id} className="flex items-start gap-3 p-3 rounded-lg bg-muted/50">
-              {getStatusIcon(activity.status)}
-              <div className="flex-1 min-w-0">
-                <p className="text-sm font-medium">{activity.message}</p>
-                <p className="text-xs text-muted-foreground">{activity.time}</p>
+            <div key={activity.id} className={`flex items-start gap-4 p-4 rounded-xl border-l-4 transition-all duration-200 hover:shadow-sm ${getStatusColor(activity.status)}`}>
+              <div className="flex-shrink-0 mt-0.5">
+                {getStatusIcon(activity.status)}
+              </div>
+              <div className="flex-1 min-w-0 space-y-1">
+                <p className="text-sm font-semibold text-violet-900 dark:text-violet-100 leading-relaxed">
+                  {activity.message}
+                </p>
+                <p className="text-xs text-violet-600/60 dark:text-violet-400/60 font-medium">
+                  {activity.time}
+                </p>
               </div>
             </div>
           ))}
@@ -92,33 +113,52 @@ function RevenueChart() {
   ];
 
   return (
-    <Card className="shadow-lg">
-      <CardHeader>
-        <CardTitle className="flex items-center gap-2">
-          <BarChart3 className="h-5 w-5" />
+    <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-indigo-50 to-indigo-100 dark:from-indigo-950/50 dark:to-indigo-900/50">
+      <CardHeader className="pb-6">
+        <CardTitle className="flex items-center gap-3 text-indigo-700 dark:text-indigo-300">
+          <div className="p-2 bg-indigo-500/10 rounded-full">
+            <BarChart3 className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
+          </div>
           Monthly Revenue
         </CardTitle>
-        <CardDescription>Revenue vs Target (Last 6 months)</CardDescription>
+        <CardDescription className="text-indigo-600/70 dark:text-indigo-400/70">Revenue vs Target (Last 6 months)</CardDescription>
       </CardHeader>
       <CardContent>
-        <div className="space-y-4">
-          {monthlyData.map((data, index) => (
-            <div key={data.month} className="flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <span className="text-sm font-medium w-8">{data.month}</span>
-                <div className="flex-1 bg-muted rounded-full h-2">
-                  <div
-                    className="bg-primary rounded-full h-2 transition-all duration-500"
-                    style={{ width: `${(data.revenue / 200000) * 100}%` }}
-                  />
+        <div className="space-y-5">
+          {monthlyData.map((data, index) => {
+            const percentage = (data.revenue / data.target) * 100;
+            const isAboveTarget = data.revenue >= data.target;
+            return (
+              <div key={data.month} className="space-y-2">
+                <div className="flex items-center justify-between">
+                  <span className="text-sm font-semibold text-indigo-900 dark:text-indigo-100 w-10">{data.month}</span>
+                  <div className="flex items-center gap-3 flex-1 ml-4">
+                    <div className="flex-1 bg-indigo-200/50 dark:bg-indigo-800/50 rounded-full h-3">
+                      <div
+                        className={`rounded-full h-3 transition-all duration-700 ${
+                          isAboveTarget ? 'bg-green-500' : 'bg-indigo-500'
+                        }`}
+                        style={{ width: `${Math.min(percentage, 100)}%` }}
+                      />
+                    </div>
+                    <div className="text-right min-w-[120px]">
+                      <div className="text-sm font-bold text-indigo-900 dark:text-indigo-100">
+                        ₹{data.revenue.toLocaleString()}
+                      </div>
+                      <div className="text-xs text-indigo-600/70 dark:text-indigo-400/70">
+                        of ₹{data.target.toLocaleString()}
+                      </div>
+                    </div>
+                  </div>
                 </div>
+                {percentage > 100 && (
+                  <div className="text-xs text-green-600 dark:text-green-400 font-medium ml-10">
+                    +{((data.revenue - data.target) / data.target * 100).toFixed(1)}% above target
+                  </div>
+                )}
               </div>
-              <div className="flex items-center gap-2 text-sm">
-                <span className="font-medium">₹{data.revenue.toLocaleString()}</span>
-                <span className="text-muted-foreground">/ ₹{data.target.toLocaleString()}</span>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </CardContent>
     </Card>
@@ -136,34 +176,54 @@ function CourseEnrollmentChart() {
   ];
 
   return (
-    <Card className="shadow-lg">
-      <CardHeader>
-        <CardTitle className="flex items-center gap-2">
-          <PieChart className="h-5 w-5" />
+    <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-emerald-50 to-emerald-100 dark:from-emerald-950/50 dark:to-emerald-900/50">
+      <CardHeader className="pb-6">
+        <CardTitle className="flex items-center gap-3 text-emerald-700 dark:text-emerald-300">
+          <div className="p-2 bg-emerald-500/10 rounded-full">
+            <PieChart className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
+          </div>
           Course Enrollment
         </CardTitle>
-        <CardDescription>Current enrollment status by course</CardDescription>
+        <CardDescription className="text-emerald-600/70 dark:text-emerald-400/70">Current enrollment status by course</CardDescription>
       </CardHeader>
       <CardContent>
-        <div className="space-y-4">
+        <div className="space-y-6">
           {courseData.map((course, index) => {
             const percentage = (course.enrolled / course.capacity) * 100;
+            const available = course.capacity - course.enrolled;
             return (
-              <div key={course.name} className="space-y-2">
-                <div className="flex justify-between text-sm">
-                  <span className="font-medium">{course.name}</span>
-                  <span className="text-muted-foreground">
-                    {course.enrolled}/{course.capacity} ({percentage.toFixed(0)}%)
-                  </span>
+              <div key={course.name} className="space-y-3">
+                <div className="flex justify-between items-center">
+                  <div>
+                    <div className="font-semibold text-emerald-900 dark:text-emerald-100 text-sm">
+                      {course.name}
+                    </div>
+                    <div className="text-xs text-emerald-600/70 dark:text-emerald-400/70">
+                      {available} spots available
+                    </div>
+                  </div>
+                  <div className="text-right">
+                    <div className="text-sm font-bold text-emerald-900 dark:text-emerald-100">
+                      {course.enrolled}/{course.capacity}
+                    </div>
+                    <div className="text-xs text-emerald-600/70 dark:text-emerald-400/70">
+                      {percentage.toFixed(1)}% filled
+                    </div>
+                  </div>
                 </div>
-                <div className="w-full bg-muted rounded-full h-2">
-                  <div
-                    className={`rounded-full h-2 transition-all duration-500 ${
-                      percentage > 90 ? 'bg-red-500' :
-                      percentage > 75 ? 'bg-yellow-500' : 'bg-green-500'
-                    }`}
-                    style={{ width: `${percentage}%` }}
-                  />
+                <div className="relative">
+                  <div className="w-full bg-emerald-200/50 dark:bg-emerald-800/50 rounded-full h-3">
+                    <div
+                      className={`rounded-full h-3 transition-all duration-700 ${
+                        percentage > 90 ? 'bg-red-500' :
+                        percentage > 75 ? 'bg-yellow-500' : 'bg-emerald-500'
+                      }`}
+                      style={{ width: `${percentage}%` }}
+                    />
+                  </div>
+                  {percentage > 90 && (
+                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full animate-pulse" />
+                  )}
                 </div>
               </div>
             );
@@ -223,102 +283,112 @@ export default function AdminDashboardPage() {
 
   return (
     <ErrorBoundary>
-      <div className="space-y-6">
+      <div className="space-y-8">
         {/* Header */}
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-          <div>
-            <h1 className="text-3xl font-headline font-bold tracking-tight text-primary">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="space-y-2">
+            <h1 className="text-3xl lg:text-4xl font-bold tracking-tight text-foreground">
               Admin Dashboard
             </h1>
-            <p className="text-muted-foreground">
+            <p className="text-muted-foreground text-base lg:text-lg">
               Comprehensive overview of your institution's performance and metrics.
             </p>
           </div>
-          <Badge variant="secondary" className="px-3 py-1">
-            <Calendar className="h-4 w-4 mr-1" />
-            {new Date().toLocaleDateString('en-IN', {
-              weekday: 'long',
-              year: 'numeric',
-              month: 'long',
-              day: 'numeric'
-            })}
-          </Badge>
+          <div className="flex items-center gap-3">
+            <Badge variant="secondary" className="px-4 py-2 text-sm">
+              <Calendar className="h-4 w-4 mr-2" />
+              {new Date().toLocaleDateString('en-IN', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+              })}
+            </Badge>
+          </div>
         </div>
 
         {/* Key Metrics Cards */}
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          <Card className="shadow-lg">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium">Total Students</CardTitle>
-              <Users className="h-4 w-4 text-muted-foreground" />
+        <div className="grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-blue-50 to-blue-100 dark:from-blue-950/50 dark:to-blue-900/50">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+              <CardTitle className="text-sm font-semibold text-blue-700 dark:text-blue-300">Total Students</CardTitle>
+              <div className="p-2 bg-blue-500/10 rounded-full">
+                <Users className="h-5 w-5 text-blue-600 dark:text-blue-400" />
+              </div>
             </CardHeader>
-            <CardContent>
-              <div className="text-2xl font-bold">
+            <CardContent className="pt-0">
+              <div className="text-2xl lg:text-3xl font-bold text-blue-900 dark:text-blue-100 mb-1">
                 {isLoading ? (
-                  <Skeleton className="h-7 w-16" />
+                  <Skeleton className="h-8 w-16" />
                 ) : (
                   <AnimatedCounter end={students.length} duration={1500} />
                 )}
               </div>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-blue-600/70 dark:text-blue-400/70 font-medium">
                 +{newApplicationsThisMonth} this month
               </p>
             </CardContent>
           </Card>
 
-          <Card className="shadow-lg">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium">Total Revenue</CardTitle>
-              <DollarSign className="h-4 w-4 text-green-600" />
+          <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-green-50 to-green-100 dark:from-green-950/50 dark:to-green-900/50">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+              <CardTitle className="text-sm font-semibold text-green-700 dark:text-green-300">Total Revenue</CardTitle>
+              <div className="p-2 bg-green-500/10 rounded-full">
+                <DollarSign className="h-5 w-5 text-green-600 dark:text-green-400" />
+              </div>
             </CardHeader>
-            <CardContent>
-              <div className="text-2xl font-bold">
+            <CardContent className="pt-0">
+              <div className="text-2xl lg:text-3xl font-bold text-green-900 dark:text-green-100 mb-1">
                 {isLoading ? (
-                  <Skeleton className="h-7 w-20" />
+                  <Skeleton className="h-8 w-24" />
                 ) : (
                   `₹${totalRevenue.toLocaleString()}`
                 )}
               </div>
-              <p className="text-xs text-muted-foreground">
-                <TrendingUp className="h-3 w-3 inline mr-1" />
+              <p className="text-xs text-green-600/70 dark:text-green-400/70 font-medium flex items-center">
+                <TrendingUp className="h-3 w-3 mr-1" />
                 +12% from last month
               </p>
             </CardContent>
           </Card>
 
-          <Card className="shadow-lg">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium">Pending Fees</CardTitle>
-              <AlertCircle className="h-4 w-4 text-yellow-600" />
+          <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-orange-50 to-orange-100 dark:from-orange-950/50 dark:to-orange-900/50">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+              <CardTitle className="text-sm font-semibold text-orange-700 dark:text-orange-300">Pending Fees</CardTitle>
+              <div className="p-2 bg-orange-500/10 rounded-full">
+                <AlertCircle className="h-5 w-5 text-orange-600 dark:text-orange-400" />
+              </div>
             </CardHeader>
-            <CardContent>
-              <div className="text-2xl font-bold">
+            <CardContent className="pt-0">
+              <div className="text-2xl lg:text-3xl font-bold text-orange-900 dark:text-orange-100 mb-1">
                 {isLoading ? (
-                  <Skeleton className="h-7 w-20" />
+                  <Skeleton className="h-8 w-24" />
                 ) : (
                   `₹${totalPendingAmount.toLocaleString()}`
                 )}
               </div>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-orange-600/70 dark:text-orange-400/70 font-medium">
                 {pendingFees.length} outstanding payments
               </p>
             </CardContent>
           </Card>
 
-          <Card className="shadow-lg">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-sm font-medium">Qualified Leads</CardTitle>
-              <UserCheck className="h-4 w-4 text-blue-600" />
+          <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-purple-50 to-purple-100 dark:from-purple-950/50 dark:to-purple-900/50">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+              <CardTitle className="text-sm font-semibold text-purple-700 dark:text-purple-300">Qualified Leads</CardTitle>
+              <div className="p-2 bg-purple-500/10 rounded-full">
+                <UserCheck className="h-5 w-5 text-purple-600 dark:text-purple-400" />
+              </div>
             </CardHeader>
-            <CardContent>
-              <div className="text-2xl font-bold">
+            <CardContent className="pt-0">
+              <div className="text-2xl lg:text-3xl font-bold text-purple-900 dark:text-purple-100 mb-1">
                 {isLoading ? (
-                  <Skeleton className="h-7 w-12" />
+                  <Skeleton className="h-8 w-12" />
                 ) : (
                   <AnimatedCounter end={qualifiedLeads} duration={1500} />
                 )}
               </div>
-              <p className="text-xs text-muted-foreground">
+              <p className="text-xs text-purple-600/70 dark:text-purple-400/70 font-medium">
                 Ready for enrollment
               </p>
             </CardContent>
@@ -326,41 +396,43 @@ export default function AdminDashboardPage() {
         </div>
 
         {/* Charts and Activity Section */}
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-6 lg:gap-8 lg:grid-cols-2">
           <RevenueChart />
           <CourseEnrollmentChart />
         </div>
 
-        {/* Activity Feed */}
-        <div className="grid gap-6 lg:grid-cols-3">
+        {/* Activity Feed and Quick Stats */}
+        <div className="grid gap-6 lg:gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <ActivityFeed />
           </div>
 
           {/* Quick Stats */}
-          <Card className="shadow-lg">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <FileText className="h-5 w-5" />
+          <Card className="shadow-sm hover:shadow-md transition-shadow duration-200 border-0 bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-950/50 dark:to-slate-900/50">
+            <CardHeader className="pb-4">
+              <CardTitle className="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+                <div className="p-2 bg-slate-500/10 rounded-full">
+                  <FileText className="h-5 w-5 text-slate-600 dark:text-slate-400" />
+                </div>
                 Quick Stats
               </CardTitle>
             </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="flex justify-between items-center">
-                <span className="text-sm text-muted-foreground">Active Courses</span>
-                <span className="font-medium">{courses.length}</span>
+            <CardContent className="space-y-5">
+              <div className="flex justify-between items-center py-2 px-3 rounded-lg bg-white/50 dark:bg-slate-800/50">
+                <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Active Courses</span>
+                <span className="font-bold text-slate-900 dark:text-slate-100">{courses.length}</span>
               </div>
-              <div className="flex justify-between items-center">
-                <span className="text-sm text-muted-foreground">Academic Years</span>
-                <span className="font-medium">{academicYears.length}</span>
+              <div className="flex justify-between items-center py-2 px-3 rounded-lg bg-white/50 dark:bg-slate-800/50">
+                <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Academic Years</span>
+                <span className="font-bold text-slate-900 dark:text-slate-100">{academicYears.length}</span>
               </div>
-              <div className="flex justify-between items-center">
-                <span className="text-sm text-muted-foreground">Applications</span>
-                <span className="font-medium">{applications.length}</span>
+              <div className="flex justify-between items-center py-2 px-3 rounded-lg bg-white/50 dark:bg-slate-800/50">
+                <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Applications</span>
+                <span className="font-bold text-slate-900 dark:text-slate-100">{applications.length}</span>
               </div>
-              <div className="flex justify-between items-center">
-                <span className="text-sm text-muted-foreground">Conversion Rate</span>
-                <span className="font-medium text-green-600">
+              <div className="flex justify-between items-center py-2 px-3 rounded-lg bg-white/50 dark:bg-slate-800/50">
+                <span className="text-sm font-medium text-slate-600 dark:text-slate-400">Conversion Rate</span>
+                <span className="font-bold text-green-600 dark:text-green-400">
                   {applications.length > 0 ? ((students.length / applications.length) * 100).toFixed(1) : 0}%
                 </span>
               </div>

@@ -33,30 +33,33 @@ export default function MyCoursesPage() {
   const { data: allCourses = [] } = useCourses();
   const { data: allProgressData = [] } = useStudentProgress(user?.uid || '');
   
-  const fetchEnrolledCourses = useCallback(() => {
-    if (!user || user.role !== 'student') {
-      setIsLoading(false);
-      setEnrolledCourses([]);
+  // Calculate enrolled courses directly in useEffect to avoid circular dependencies
+  useEffect(() => {
+    if (authLoading || !user || user.role !== 'student') {
+      if (!authLoading) {
+        setIsLoading(false);
+        setEnrolledCourses([]);
+      }
       return;
     }
+
     setIsLoading(true);
     try {
-
       const userAcceptedApplications = applications.filter(
         (app: StudentApplication) => app.status === 'Accepted'
       );
-      
+
       const coursesMap = new Map(allCourses.map((course: Course) => [course.id, course]));
       const progressMap = new Map(allProgressData.map((p: StudentCourseProgress) => [p.courseId, p]));
-      
+
       const currentEnrolledCourses = userAcceptedApplications.reduce((acc: EnrolledCourse[], app: StudentApplication) => {
         const course = coursesMap.get(app.desiredCourse) as Course | undefined;
         if (course) {
           // Calculate unit-based progress
-          const totalUnits = course.semesters.reduce((semTotal: number, sem: any) => 
-            semTotal + sem.subjects.reduce((subTotal: number, sub: any) => 
-                subTotal + (sub.units?.length || 0), 0), 0);
-          
+          const totalUnits = course.semesters?.reduce((semTotal: number, sem: any) =>
+            semTotal + (sem.subjects?.reduce((subTotal: number, sub: any) =>
+                subTotal + (sub.units?.length || 0), 0) || 0), 0) || 0;
+
           const courseProgress = progressMap.get(course.id) as StudentCourseProgress | undefined;
           const completedUnitsCount = courseProgress?.completedUnits?.length || 0;
           const progressPercentage = totalUnits > 0 ? Math.round((completedUnitsCount / totalUnits) * 100) : 0;
@@ -81,13 +84,7 @@ export default function MyCoursesPage() {
     } finally {
       setIsLoading(false);
     }
-  }, [user, toast, allCourses, allProgressData, applications]);
-
-  useEffect(() => {
-    if (!authLoading) { 
-      fetchEnrolledCourses();
-    }
-  }, [authLoading, fetchEnrolledCourses]);
+  }, [authLoading, user, applications, allCourses, allProgressData, toast]);
 
   if (isLoading || authLoading) {
     return (

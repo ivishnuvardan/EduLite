@@ -534,16 +534,9 @@ export default function FeeManagementPage() {
               Oversee and manage student fee payments and statuses.
             </p>
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-3">
             <Button
-              variant="outline"
-              onClick={exportFeesToCSV}
-              disabled={isLoading || fees.length === 0}
-            >
-              <Download className="mr-2 h-4 w-4" /> Export Fees
-            </Button>
-            <Button
-              className="bg-blue-600 hover:bg-blue-700 text-white"
+              className="bg-blue-600 hover:bg-blue-700 text-white shadow-sm"
               onClick={handleSendFeeReminders}
               disabled={isSendingFeeReminders}
             >
@@ -558,6 +551,7 @@ export default function FeeManagementPage() {
               variant="destructive"
               onClick={handleSendReminders}
               disabled={isSendingReminders}
+              className="shadow-sm"
             >
               {isSendingReminders ? (
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" />
@@ -568,7 +562,7 @@ export default function FeeManagementPage() {
             </Button>
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="outline">
+                <Button variant="outline" className="shadow-sm">
                   <Filter className="mr-2 h-4 w-4" /> Filter Status
                 </Button>
               </DropdownMenuTrigger>

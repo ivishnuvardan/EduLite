@@ -40,7 +40,7 @@ export function NavLinks() {
   const filteredNavItems = navItems.filter(item => item.roles.includes(user.role));
 
   return (
-    <SidebarMenu>
+    <SidebarMenu className="space-y-1">
       {filteredNavItems.map((item) => {
         const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href));
         return (
@@ -49,13 +49,30 @@ export function NavLinks() {
               <SidebarMenuButton
                 isActive={isActive}
                 className={cn(
-                  'w-full justify-start',
-                  isActive && 'bg-sidebar-accent text-sidebar-accent-foreground',
+                  'w-full justify-start h-11 px-3 rounded-lg transition-all duration-200 group',
+                  isActive
+                    ? 'bg-gradient-to-r from-primary to-primary/90 text-primary-foreground shadow-md shadow-primary/20'
+                    : 'hover:bg-sidebar-accent/50 text-sidebar-foreground hover:text-sidebar-accent-foreground',
                 )}
                 tooltip={item.label}
               >
-                <item.icon className="h-5 w-5" />
-                <span className="truncate">{item.label}</span>
+                <item.icon className={cn(
+                  "h-5 w-5 transition-colors duration-200",
+                  isActive
+                    ? "text-primary-foreground"
+                    : "text-sidebar-foreground/70 group-hover:text-sidebar-accent-foreground"
+                )} />
+                <span className={cn(
+                  "truncate font-medium transition-colors duration-200",
+                  isActive
+                    ? "text-primary-foreground"
+                    : "text-sidebar-foreground group-hover:text-sidebar-accent-foreground"
+                )}>
+                  {item.label}
+                </span>
+                {isActive && (
+                  <div className="ml-auto w-1.5 h-1.5 bg-primary-foreground rounded-full" />
+                )}
               </SidebarMenuButton>
             </Link>
           </SidebarMenuItem>

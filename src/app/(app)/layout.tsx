@@ -60,10 +60,12 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       
       <SidebarInset> {/* SidebarInset is a <main> tag itself and handles flex-1 for horizontal space */}
         {/* Removed AppHeader for clean experience */}
-        <div className="flex-1 p-4 md:p-6 lg:p-8 overflow-y-auto">
-          {children}
+        <div className="flex-1 overflow-y-auto">
+          <div className="container mx-auto px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10 max-w-7xl">
+            {children}
+          </div>
         </div>
-        
+
         {/* PWA Components */}
         <InstallPrompt />
         <UpdateNotification />
