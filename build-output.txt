@@ -1,0 +1,707 @@
+
+> edulite@0.1.0 build
+> next build
+
+   Ôû▓ Next.js 15.3.3
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ ÔÜá Compiled with warnings in 8.0s
+
+./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/answer-faq.ts
+
+./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/answer-faq.ts
+
+./node_modules/handlebars/lib/index.js
+require.extensions is not supported by webpack. Use a loader instead.
+
+Import trace for requested module:
+./node_modules/handlebars/lib/index.js
+./node_modules/dotprompt/dist/index.js
+./node_modules/@genkit-ai/core/lib/registry.js
+./node_modules/genkit/lib/registry.js
+./node_modules/genkit/lib/genkit.js
+./node_modules/genkit/lib/index.mjs
+./src/ai/flows/answer-faq.ts
+
+ Ô£ô Compiled successfully in 13.0s
+   Linting and checking validity of types ...
+
+Failed to compile.
+
+./src/actions/academicYearActions.ts
+64:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+74:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+114:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+123:46  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+343:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/actions/applicationActions.ts
+83:49  Warning: '_transaction' is defined but never used.  @typescript-eslint/no-unused-vars
+595:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+601:11  Warning: '_validatedData' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+607:49  Warning: '_transaction' is defined but never used.  @typescript-eslint/no-unused-vars
+769:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/courseActions.ts
+278:74  Warning: '_index' is defined but never used.  @typescript-eslint/no-unused-vars
+432:12  Warning: '_e' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/feeActions.ts
+37:7  Warning: '_createStudentFeeSchema' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+111:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+311:68  Warning: '_idToken' is defined but never used.  @typescript-eslint/no-unused-vars
+987:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1061:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1115:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1141:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1200:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1307:11  Warning: '_authenticatedUser' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1506:11  Warning: '_hasSimilarFee' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+1506:47  Warning: '_fee' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/leadActions.ts
+222:30  Warning: '_inquiryDate' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+327:30  Warning: '_inquiryDate' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/migrationActions.ts
+112:19  Warning: '_data' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+119:12  Warning: '_error' is defined but never used.  @typescript-eslint/no-unused-vars
+238:12  Warning: '_error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/notificationActions.ts
+18:7  Warning: '_createNotificationSchema' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+114:93  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+152:89  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+186:85  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/actions/progressActions.ts
+9:7  Warning: '_PROGRESS_COLLECTION' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+68:11  Warning: '_progressData' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/settingsActions.ts
+9:7  Warning: '_SETTINGS_COLLECTION' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/actions/specializationActions.ts
+86:37  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/actions/studentActions.ts
+45:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+466:19  Warning: '_applicationData' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+541:48  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(app)/admin/migrations/page.tsx
+66:30  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+66:43  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/app/(app)/dashboard/page.tsx
+105:14  Warning: '_error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/(app)/financial-reports/page.tsx
+46:17  Warning: '_reportData' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+46:41  Warning: '_isLoadingReports' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+47:17  Warning: '_transactions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+72:14  Warning: '_data' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+72:21  Warning: '_transactions' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+102:63  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+103:64  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+106:6  Warning: React Hook useMemo has an unnecessary dependency: 'reportData'. Either exclude it or remove the dependency array. Outer scope values like 'reportData' aren't valid dependencies because mutating them doesn't re-render the component.  react-hooks/exhaustive-deps
+307:63  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+313:89  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+363:65  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+370:76  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/(app)/my-courses/page.tsx
+26:53  Warning: '_getIdToken' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/(app)/my-courses/[courseId]/page.tsx
+84:6  Warning: React Hook useEffect has a missing dependency: 'getIdToken'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/app/(app)/my-fees/page.tsx
+57:8  Warning: React Hook useCallback has a missing dependency: 'getIdToken'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/app/(app)/settings/page.tsx
+88:16  Warning: '_error' is defined but never used.  @typescript-eslint/no-unused-vars
+182:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+322:57  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/app/(app)/students/new/page.tsx
+72:37  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+98:43  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+105:6  Warning: React Hook React.useMemo has a missing dependency: 'form'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+105:38  Warning: React Hook React.useMemo has a complex expression in the dependency array. Extract it to a separate variable so it can be statically checked.  react-hooks/exhaustive-deps
+129:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+153:13  Warning: 'result' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+202:30  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+291:40  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+309:40  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+473:37  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+473:48  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/app/(app)/students/[studentId]/page.tsx
+6:10  Warning: 'getStudentFeesByStudentId' is defined but never used.  @typescript-eslint/no-unused-vars
+10:10  Warning: 'getStudentProgressForAllCourses' is defined but never used.  @typescript-eslint/no-unused-vars
+11:35  Warning: 'Course' is defined but never used.  @typescript-eslint/no-unused-vars
+11:43  Warning: 'StudentFee' is defined but never used.  @typescript-eslint/no-unused-vars
+11:66  Warning: 'StudentCourseProgress' is defined but never used.  @typescript-eslint/no-unused-vars
+17:60  Warning: 'Loader2' is defined but never used.  @typescript-eslint/no-unused-vars
+17:84  Warning: 'BookOpen' is defined but never used.  @typescript-eslint/no-unused-vars
+75:37  Error: React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+76:29  Error: React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+77:57  Error: React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+78:51  Error: React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+79:67  Error: React Hook "useState" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+81:21  Error: React Hook "useToast" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+82:32  Error: React Hook "useAuth" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+84:28  Error: React Hook "useCallback" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+111:3  Error: React Hook "useEffect" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+116:3  Error: React Hook "useEffect" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+122:18  Error: React Hook "useMemo" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+124:29  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+127:26  Error: React Hook "useMemo" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+129:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+132:30  Error: React Hook "useMemo" is called conditionally. React Hooks must be called in the exact same order in every component render.  react-hooks/rules-of-hooks
+134:72  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+135:62  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+260:93  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+292:41  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+331:53  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+331:86  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+331:123  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+331:188  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/app/capture-lead/LeadCaptureForm.tsx
+15:33  Warning: 'SelectGroup' is defined but never used.  @typescript-eslint/no-unused-vars
+15:58  Warning: 'SelectLabel' is defined but never used.  @typescript-eslint/no-unused-vars
+83:6  Warning: React Hook useMemo has a missing dependency: 'form'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+83:38  Warning: React Hook useMemo has a complex expression in the dependency array. Extract it to a separate variable so it can be statically checked.  react-hooks/exhaustive-deps
+
+./src/app/capture-lead/page.tsx
+8:15  Warning: 'Course' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/app/clear-session/page.tsx
+97:26  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+97:66  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+97:88  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/app/layout.tsx
+44:9  Warning: Custom fonts not added in `pages/_document.js` will only load for a single page. This is discouraged. See: https://nextjs.org/docs/messages/no-page-custom-font  @next/next/no-page-custom-font
+
+./src/app/offline/page.tsx
+20:46  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+22:30  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/ab-testing/FeatureFlagDashboard.tsx
+15:79  Warning: 'DialogTrigger' is defined but never used.  @typescript-eslint/no-unused-vars
+20:35  Warning: 'Settings' is defined but never used.  @typescript-eslint/no-unused-vars
+20:65  Warning: 'Eye' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/academic-years/AcademicYearCard.tsx
+20:3  Warning: 'Plus' is defined but never used.  @typescript-eslint/no-unused-vars
+21:3  Warning: 'Clock' is defined but never used.  @typescript-eslint/no-unused-vars
+77:9  Warning: 'isActive' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/ai/FaqAssistant.tsx
+3:20  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/analytics/AIInsights.tsx
+3:38  Warning: 'useMemo' is defined but never used.  @typescript-eslint/no-unused-vars
+17:3  Warning: 'BarChart3' is defined but never used.  @typescript-eslint/no-unused-vars
+18:3  Warning: 'Users' is defined but never used.  @typescript-eslint/no-unused-vars
+19:3  Warning: 'DollarSign' is defined but never used.  @typescript-eslint/no-unused-vars
+20:3  Warning: 'BookOpen' is defined but never used.  @typescript-eslint/no-unused-vars
+27:10  Warning: 'useQuery' is defined but never used.  @typescript-eslint/no-unused-vars
+41:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+58:15  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+59:19  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+60:11  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+61:14  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+186:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+202:6  Warning: React Hook useEffect has missing dependencies: 'generateInsights' and 'insights.length'. Either include them or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/components/analytics/PredictiveCharts.tsx
+5:10  Warning: 'Button' is defined but never used.  @typescript-eslint/no-unused-vars
+25:3  Warning: 'PieChart' is defined but never used.  @typescript-eslint/no-unused-vars
+26:3  Warning: 'Pie' is defined but never used.  @typescript-eslint/no-unused-vars
+27:3  Warning: 'Cell' is defined but never used.  @typescript-eslint/no-unused-vars
+34:3  Warning: 'Calendar' is defined but never used.  @typescript-eslint/no-unused-vars
+42:29  Warning: 'startOfMonth' is defined but never used.  @typescript-eslint/no-unused-vars
+47:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+48:18  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+75:27  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+99:7  Warning: 'COLORS' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+101:47  Warning: 'data' is defined but never used.  @typescript-eslint/no-unused-vars
+102:26  Warning: 'setSelectedMetric' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+120:56  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+121:54  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+138:54  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+146:32  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+283:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/applications/SecureApplicationsPage.tsx
+61:35  Warning: 'Course' is defined but never used.  @typescript-eslint/no-unused-vars
+61:43  Warning: 'PaginatedResult' is defined but never used.  @typescript-eslint/no-unused-vars
+96:18  Warning: 'setSortBy' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+97:21  Warning: 'setSortOrder' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+235:31  Warning: 'options' is defined but never used.  @typescript-eslint/no-unused-vars
+235:94  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+535:113  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/apply/ApplicationForm.tsx
+10:33  Warning: 'SelectGroup' is defined but never used.  @typescript-eslint/no-unused-vars
+10:58  Warning: 'SelectLabel' is defined but never used.  @typescript-eslint/no-unused-vars
+14:23  Warning: 'EducationDetails' is defined but never used.  @typescript-eslint/no-unused-vars
+203:6  Warning: React Hook useMemo has a missing dependency: 'form'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+203:38  Warning: React Hook useMemo has a complex expression in the dependency array. Extract it to a separate variable so it can be statically checked.  react-hooks/exhaustive-deps
+279:13  Warning: 'selectedCourse' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+338:9  Warning: 'completionYears' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+371:34  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+384:34  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/AsyncErrorBoundary.tsx
+12:15  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+114:10  Warning: Component definition is missing display name  react/display-name
+
+./src/components/bulk-operations/BulkEmailDialog.tsx
+17:3  Warning: 'Users' is defined but never used.  @typescript-eslint/no-unused-vars
+22:3  Warning: 'AlertCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+24:3  Warning: 'X' is defined but never used.  @typescript-eslint/no-unused-vars
+25:3  Warning: 'Plus' is defined but never used.  @typescript-eslint/no-unused-vars
+26:3  Warning: 'Trash2' is defined but never used.  @typescript-eslint/no-unused-vars
+29:10  Warning: 'cn' is defined but never used.  @typescript-eslint/no-unused-vars
+206:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+217:9  Warning: 'selectedRecipientsData' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/courses/CourseList.tsx
+11:40  Warning: 'Loader2' is defined but never used.  @typescript-eslint/no-unused-vars
+172:20  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+172:35  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+239:95  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+239:109  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/components/courses/CurriculumManager.tsx
+261:150  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+261:182  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/components/courses/FeeStructureManager.tsx
+8:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+93:6  Warning: React Hook useCallback has a missing dependency: 'getIdToken'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+232:20  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+232:33  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+296:61  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+296:83  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+314:51  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+314:71  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+314:134  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+314:149  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/components/courses/SecureCoursesPage.tsx
+97:12  Warning: 'coursesError' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+98:14  Warning: 'refetchCourses' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+117:24  Warning: '_courseId' is defined but never used.  @typescript-eslint/no-unused-vars
+157:15  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+177:15  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+222:9  Warning: 'ErrorDisplay' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/courses/SubjectDialog.tsx
+23:24  Warning: 'StudyMaterial' is defined but never used.  @typescript-eslint/no-unused-vars
+23:39  Warning: 'Unit' is defined but never used.  @typescript-eslint/no-unused-vars
+230:74  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+230:100  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/dashboard/LeadTable.tsx
+26:10  Warning: 'useToast' is defined but never used.  @typescript-eslint/no-unused-vars
+219:83  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+219:104  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+./src/components/dashboard/SecureDashboard.tsx
+91:16  Warning: 'leadsError' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+92:18  Warning: 'refetchLeads' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+117:16  Warning: 'studentsError' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+134:16  Warning: 'coursesError' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+175:19  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+200:19  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+216:11  Warning: 'ErrorDisplay' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+247:57  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+247:64  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/dashboard/SecureLeadsTable.tsx
+83:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+111:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/examples/Phase4Integration.tsx
+53:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/fee-management/SecureFeeManagementPage.tsx
+26:3  Warning: 'Plus' is defined but never used.  @typescript-eslint/no-unused-vars
+66:58  Warning: 'PaginatedResult' is defined but never used.  @typescript-eslint/no-unused-vars
+104:18  Warning: 'setSortBy' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+105:21  Warning: 'setSortOrder' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+338:31  Warning: 'options' is defined but never used.  @typescript-eslint/no-unused-vars
+338:94  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/forms/SecureEntityForms.tsx
+123:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+153:18  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+391:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+410:18  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+441:42  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/invoice/FeeActions.tsx
+11:22  Warning: 'FeeStatus' is defined but never used.  @typescript-eslint/no-unused-vars
+19:9  Warning: 'router' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/leads/LeadDialog.tsx
+21:33  Warning: 'SelectGroup' is defined but never used.  @typescript-eslint/no-unused-vars
+21:58  Warning: 'SelectLabel' is defined but never used.  @typescript-eslint/no-unused-vars
+68:9  Warning: 'groupedCourses' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+120:6  Warning: React Hook React.useEffect has a missing dependency: 'findSelectValueForCourseId'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/components/monitoring/PerformanceDashboard.tsx
+14:20  Warning: 'Zap' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/navigation/NavLinks.tsx
+6:37  Warning: 'Users' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/navigation/UserProfileSection.tsx
+5:10  Warning: 'Avatar' is defined but never used.  @typescript-eslint/no-unused-vars
+5:18  Warning: 'AvatarFallback' is defined but never used.  @typescript-eslint/no-unused-vars
+7:10  Warning: 'Button' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/notifications/NotificationBell.tsx
+5:10  Warning: 'useRouter' is defined but never used.  @typescript-eslint/no-unused-vars
+97:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+144:20  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+144:47  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/notifications/SecureNotificationCenter.tsx
+134:19  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+163:11  Warning: 'ErrorDisplay' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/performance/PerformanceMonitoringDashboard.tsx
+22:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+23:50  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+66:9  Warning: 'getRatingColor' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+191:64  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+243:86  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/pwa/OfflineManager.tsx
+13:3  Warning: 'Download' is defined but never used.  @typescript-eslint/no-unused-vars
+14:3  Warning: 'Upload' is defined but never used.  @typescript-eslint/no-unused-vars
+30:9  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+86:6  Warning: React Hook useEffect has a missing dependency: 'syncOfflineActions'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+100:57  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+122:9  Warning: 'addOfflineAction' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+246:16  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/real-time/ConnectionStatus.tsx
+3:27  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/real-time/RealtimeNotifications.tsx
+3:27  Warning: 'useEffect' is defined but never used.  @typescript-eslint/no-unused-vars
+18:3  Warning: 'CheckCircle' is defined but never used.  @typescript-eslint/no-unused-vars
+19:3  Warning: 'Info' is defined but never used.  @typescript-eslint/no-unused-vars
+34:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+56:52  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+108:54  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+129:13  Warning: 'tableConfig' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+361:10  Warning: 'notifications' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+365:54  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/real-time/RealtimeProvider.tsx
+14:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+25:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+52:52  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+61:6  Warning: React Hook useEffect has a missing dependency: 'reconnect'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+75:33  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+82:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+221:6  Warning: React Hook useEffect has a missing dependency: 'config'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/components/reports/EnhancedReportsPage.tsx
+4:10  Warning: 'useQuery' is defined but never used.  @typescript-eslint/no-unused-vars
+8:10  Warning: 'Badge' is defined but never used.  @typescript-eslint/no-unused-vars
+32:3  Warning: 'BookOpen' is defined but never used.  @typescript-eslint/no-unused-vars
+39:18  Warning: 'subDays' is defined but never used.  @typescript-eslint/no-unused-vars
+39:27  Warning: 'startOfMonth' is defined but never used.  @typescript-eslint/no-unused-vars
+39:41  Warning: 'endOfMonth' is defined but never used.  @typescript-eslint/no-unused-vars
+55:17  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+507:64  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/settings/SystemSettingsPage.tsx
+8:10  Warning: 'Separator' is defined but never used.  @typescript-eslint/no-unused-vars
+10:3  Warning: 'Settings' is defined but never used.  @typescript-eslint/no-unused-vars
+14:3  Warning: 'DollarSign' is defined but never used.  @typescript-eslint/no-unused-vars
+58:10  Warning: 'systemSettings' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+89:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+142:14  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+202:43  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/students/SecureStudentsPage.tsx
+152:15  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+172:15  Warning: 'error' is defined but never used.  @typescript-eslint/no-unused-vars
+696:31  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/students/StudentEditDialog.tsx
+23:10  Warning: 'format' is defined but never used.  @typescript-eslint/no-unused-vars
+102:38  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+115:38  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./src/components/ui/advanced-filters.tsx
+13:3  Warning: 'Filter' is defined but never used.  @typescript-eslint/no-unused-vars
+16:3  Warning: 'Search' is defined but never used.  @typescript-eslint/no-unused-vars
+21:10  Warning: 'DateRange' is defined but never used.  @typescript-eslint/no-unused-vars
+33:18  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+53:50  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/advanced-search.tsx
+29:3  Warning: 'Calendar' is defined but never used.  @typescript-eslint/no-unused-vars
+41:11  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+48:46  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+70:67  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+73:11  Warning: 'debouncedSearchTerm' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+96:68  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+320:66  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/animated-counter.tsx
+114:13  Warning: 'progressValue' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/bulk-operations.tsx
+20:3  Warning: 'Edit' is defined but never used.  @typescript-eslint/no-unused-vars
+55:3  Warning: 'keyField' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+102:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/enhanced-toast.tsx
+33:3  Warning: 'id' is defined but never used.  @typescript-eslint/no-unused-vars
+53:6  Warning: React Hook React.useEffect has a missing dependency: 'handleClose'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./src/components/ui/export-dialog.tsx
+33:3  Warning: 'Calendar' is defined but never used.  @typescript-eslint/no-unused-vars
+45:60  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+70:3  Warning: 'data' is defined but never used.  @typescript-eslint/no-unused-vars
+117:59  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+158:38  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/OfflineIndicator.tsx
+15:11  Warning: 'isOffline' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+52:11  Warning: 'isOffline' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/components/ui/responsive-table.tsx
+16:20  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+16:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+22:9  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+27:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/components/ui/virtualized-table.tsx
+16:20  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+43:39  Warning: 'keyField' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+92:8  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/contexts/AuthContext.tsx
+183:6  Warning: React Hook useEffect has a missing dependency: 'createDefaultProfile'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+190:15  Warning: 'data' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/hooks/use-accessibility.ts
+77:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/use-pwa.ts
+34:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/use-toast.ts
+21:7  Warning: 'actionTypes' is assigned a value but only used as a type.  @typescript-eslint/no-unused-vars
+
+./src/hooks/useAcademicYears.ts
+10:15  Warning: 'AcademicYear' is defined but never used.  @typescript-eslint/no-unused-vars
+20:13  Warning: 'idToken' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/hooks/useCourses.ts
+9:15  Warning: 'Course' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/hooks/useFees.ts
+3:21  Warning: 'optimisticUpdates' is defined but never used.  @typescript-eslint/no-unused-vars
+17:19  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+67:74  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+69:50  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/useOfflineStatus.ts
+65:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/usePerformance.ts
+25:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+62:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+122:33  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+135:33  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/useProgress.ts
+33:88  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/useRealtime.ts
+13:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+14:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+15:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+26:34  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+46:31  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+53:19  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/useSecureActions.ts
+14:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+27:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+34:37  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+35:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+55:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+128:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+129:18  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+153:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+249:41  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+250:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+252:31  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+274:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+348:35  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+349:18  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+351:23  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+352:24  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+352:32  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+374:43  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+425:43  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/hooks/useStudents.ts
+11:15  Warning: 'EnrolledStudent' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/hooks/useUrlState.ts
+88:56  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+106:31  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/audit-logger.ts
+39:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+86:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+102:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+121:30  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+161:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/auth-error-handler.ts
+14:39  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+33:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+51:43  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/database-transactions.ts
+17:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+21:25  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+66:31  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+103:15  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+139:15  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/email.ts
+20:39  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+22:21  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/errors.ts
+12:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+25:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+53:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+72:41  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+72:66  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+85:36  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/export-utils.ts
+12:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+18:9  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+80:33  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+94:36  Warning: '_metadata' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+233:61  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+239:18  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/feature-flags/feature-flags.ts
+23:27  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+29:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+36:37  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+42:27  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+194:42  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+283:46  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+403:67  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/migrations/run-migration.ts
+44:19  Warning: '_academicYears' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./src/lib/pagination.ts
+45:20  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+94:33  Warning: '_T' is defined but never used.  @typescript-eslint/no-unused-vars
+94:38  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+95:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+115:10  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+118:4  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/pwa.ts
+85:26  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+170:44  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/rate-limiter.ts
+206:47  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+206:61  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/react-query.ts
+128:45  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+130:59  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+131:23  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+135:51  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+137:66  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+138:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+142:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+143:59  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+147:59  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+148:26  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/seo/metadata.ts
+25:37  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+101:75  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/server-auth.ts
+21:58  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+88:72  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+98:75  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+111:79  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+202:72  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+212:55  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/supabase-auth.tsx
+12:56  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+15:28  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+78:69  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+101:41  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/lib/type-guards.ts
+20:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+21:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+22:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+36:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+37:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+38:22  Warning: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+
+./src/middleware.ts
+176:59  Warning: '_options' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./src/types/react-query.d.ts
+2:31  Warning: '_TData' is defined but never used.  @typescript-eslint/no-unused-vars
+2:49  Warning: '_TError' is defined but never used.  @typescript-eslint/no-unused-vars
+2:68  Warning: '_TVariables' is defined but never used.  @typescript-eslint/no-unused-vars
+2:88  Warning: '_TContext' is defined but never used.  @typescript-eslint/no-unused-vars
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules

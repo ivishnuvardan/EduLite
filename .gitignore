@@ -1,0 +1,109 @@
+# ===================================
+# EduLite - Clean .gitignore
+# ===================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+jspm_packages/
+
+# Package manager files
+.npm
+.yarn-integrity
+*.tgz
+
+# Next.js
+/.next/
+/out/
+.next
+out
+.next/analyze/
+
+# Build outputs
+/build
+/dist
+.nuxt
+.storybook-out
+
+# Testing
+/coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase
+service-account.json
+service-account-*.json
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Deployment
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE & Editors
+.vscode/
+.idea/
+.vscode-test
+*.swp
+*.swo
+*~
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Cache directories
+.cache
+.parcel-cache
+.eslintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Temporary folders
+tmp/
+temp/
+
+# Sensitive files
+*.key
+*.pem
+
+# Optional files
+.node_repl_history
+
+# Google IDX (Cloud IDE)
+.idx/
